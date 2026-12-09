@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- ViewQ: a glass lens drawn in one stroke that unrolls into the prompter's lit reading line. -->
+  <defs>
+    <linearGradient id="vq-tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2c2d33"/>
+      <stop offset="1" stop-color="#0b0c0f"/>
+    </linearGradient>
+    <linearGradient id="vq-rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="vq-glass" cx="0.36" cy="0.3" r="0.85">
+      <stop offset="0" stop-color="#34445f"/>
+      <stop offset="0.55" stop-color="#141922"/>
+      <stop offset="1" stop-color="#0b0d12"/>
+    </radialGradient>
+    <linearGradient id="vq-line" gradientUnits="userSpaceOnUse" x1="470" y1="0" x2="832" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#8ec0ff"/>
+    </linearGradient>
+    <filter id="vq-glow" x="-40%" y="-250%" width="180%" height="600%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+  </defs>
+  <rect x="32" y="32" width="960" height="960" rx="216" fill="url(#vq-tile)"/>
+  <rect x="35" y="35" width="954" height="954" rx="213" fill="none" stroke="url(#vq-rim)" stroke-width="6"/>
+  <g transform="translate(32 32) scale(0.9375)">
+    <circle cx="470" cy="462" r="194" fill="url(#vq-glass)"/>
+    <rect x="572" y="664" width="260" height="68" rx="34" fill="#3d8bff" opacity="0.9" filter="url(#vq-glow)"/>
+    <path d="M470 698 A236 236 0 0 0 706 462 A236 236 0 0 0 470 226 A236 236 0 0 0 234 462 A236 236 0 0 0 470 698" fill="none" stroke="#ffffff" stroke-width="84"/>
+    <path d="M470 698 L790 698" fill="none" stroke="url(#vq-line)" stroke-width="84" stroke-linecap="round"/>
+    <path d="M338 386 A146 146 0 0 1 426 322" fill="none" stroke="#ffffff" stroke-opacity="0.42" stroke-width="22" stroke-linecap="round"/>
+  </g>
+</svg>
